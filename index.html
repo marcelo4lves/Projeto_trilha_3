@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>ToDo List</title>
+
+</head>
+<body>
+       <div class="container">
+
+        <header>
+            <h1>Lista de Tarefas</h1>
+
+            <button id="btnTema">
+                 Modo Escuro/Claro
+            </button>
+        </header>
+
+        <section class="nova-tarefa">
+
+            <h2>Nova Tarefa</h2>
+
+            <form id="formTarefa">
+
+                <input
+                    type="text"
+                    id="titulo"
+                    placeholder="Título da tarefa"
+                    required
+                >
+
+                <textarea
+                    id="descricao"
+                    placeholder="Descrição da tarefa"
+                    rows="4"
+                ></textarea>
+
+                <select id="categoria">
+
+                    <option value="Estudos">Estudos</option>
+                    <option value="Trabalho">Trabalho</option>
+                    <option value="Pessoal">Pessoal</option>
+                    <option value="Outros">Outros</option>
+
+                </select>
+
+                <button type="submit">
+                    Adicionar Tarefa
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="pesquisa">
+
+            <input
+                type="text"
+                id="buscar"
+                placeholder="Buscar tarefa..."
+            >
+
+        </section>
+
+        <section class="filtros">
+
+            <button id="btnTodas">
+                Todas
+            </button>
+
+            <button id="btnAtivas">
+                Ativas
+            </button>
+
+            <button id="btnConcluidas">
+                Concluídas
+            </button>
+
+        </section>
+
+        <section class="estatisticas">
+
+            <h3>Estatísticas</h3>
+
+            <p>Total: <span id="total">0</span></p>
+
+            <p>Concluídas: <span id="concluidas">0</span></p>
+
+            <p>Pendentes: <span id="pendentes">0</span></p>
+
+        </section>
+
+        <section>
+
+            <h2>Minhas Tarefas</h2>
+
+            <div id="listaTarefas">
+
+                <!-- As tarefas aparecerão aqui -->
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="js/local.js"></script>
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
